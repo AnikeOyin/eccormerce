@@ -1,0 +1,268 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+.navbar {
+  display: flex;
+  width: 90%;
+  margin: 0 auto;
+  justify-content: space-between;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  align-items: center;
+}
+
+.fa-bars {
+  display: none;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  gap: 40px;
+}
+a {
+  &:hover {
+    color: #1e00a9;
+  }
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.navbar h1 {
+  color: #1e00a9;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  background-image:
+    linear-gradient(
+      to right,
+      #f8f9ff 0%,
+      color-mix(in srgb, #f8f9ff 80%, transparent) 50%,
+      transparent 100%
+    ),
+    url("hero.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 80;
+  object-fit: contain;
+  min-height: 500px;
+}
+
+.header .container {
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+}
+
+.header .container .msg {
+  color: #1e00a9;
+  background-color: #e1dff5;
+  padding: 4px 12px;
+  display: inline-block;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.header img {
+  width: 350px;
+}
+
+.btn1 {
+  background-color: #1e00a9;
+  border: 1px solid #1e00a9;
+  color: white;
+  width: 250px;
+  height: 50px;
+  text-align: center;
+}
+
+.product-section {
+  width: 90%;
+  margin: 0 auto;
+  padding: 70px 0 70px 0;
+}
+
+.product-section .subtitle {
+  font-size: 12px;
+  padding-top: 10px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #c7c4d8;
+}
+.product {
+  border: 1px solid #c7c4d8;
+  padding: 20px;
+  background-color: #f8f9ff;
+}
+.product h2 {
+  font-weight: 300;
+}
+.product p {
+  font-weight: light;
+  margin-top: 15px;
+  font-size: 12px;
+}
+.products {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  margin-top: 50px;
+  gap: 10px;
+}
+
+.product img {
+  width: 100%;
+  max-height: 294px;
+  margin: 0 auto;
+}
+.cart h5 {
+  color: #1e00a9;
+}
+
+.cart {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  align-items: center;
+}
+.carticon {
+  background-color: #1e00a9;
+  width: 30px;
+  color: white;
+  padding-bottom: 5px;
+  padding-top: 5px;
+  height: 20px;
+  text-align: center;
+}
+
+.carts {
+  display: flex;
+  flex-direction: column !important;
+  gap: 10px;
+  position: absolute;
+  right: 0;
+  background-color: white;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.carts .cart-product {
+  width: 300px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-product img {
+  width: 100px;
+  height: 100px;
+}
+
+#total {
+  text-align: right;
+  padding-bottom: 20px;
+  font-weight: bold;
+}
+
+.foot {
+  border-top: 1px solid #c7c4d8;
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  margin: 0 auto;
+  padding-top: 20px;
+}
+.footer-text {
+  font-size: 12px;
+  display: flex;
+  gap: 40px;
+}
+
+.footer-logo p {
+  font-size: 12px;
+}
+.footer-logo h1 {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.hide {
+  display: none !important;
+}
+
+.show {
+  display: block !important;
+}
+
+.flex {
+  display: flex !important;
+}
+
+.grid {
+  display: grid !important;
+}
+
+.fa-solid {
+  cursor: pointer;
+}
+
+@media screen and (max-width: 700px) {
+  .navbar {
+    justify-content: space-between;
+  }
+  .fa-bars {
+    display: block;
+  }
+  .nav {
+    flex-direction: column;
+    gap: 10px;
+    display: none;
+  }
+  .header {
+    padding-bottom: 30px;
+  }
+  .header img {
+    width: 200px;
+  }
+  .products {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .footer {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .footer-text {
+    flex-direction: column;
+    gap: 10px;
+    padding-bottom: 30px;
+  }
+  .fa-magnifying-glass {
+    display: none;
+  }
+  .fa-user {
+    display: none;
+  }
+  .mobile-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 90%;
+    margin: 0 auto;
+    padding-top: 10px;
+    padding-bottom: 20px;
+  }
+}
