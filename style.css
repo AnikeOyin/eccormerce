@@ -23,11 +23,13 @@
   justify-content: space-between;
   font-size: 14px;
   gap: 40px;
+  text-decoration: none;
 }
 a {
   &:hover {
     color: #1e00a9;
   }
+  text-decoration: none;
 }
 
 .icons {
@@ -184,11 +186,13 @@ a {
   width: 90%;
   margin: 0 auto;
   padding-top: 20px;
+  padding-bottom: 60px;
 }
 .footer-text {
   font-size: 12px;
   display: flex;
   gap: 40px;
+  padding-bottom: 40px;
 }
 
 .footer-logo p {
@@ -218,7 +222,346 @@ a {
 .fa-solid {
   cursor: pointer;
 }
+.arrivals {
+  text-align: center;
+  font-size: 50px;
+  margin-top: 70px;
+  margin-bottom: 150px;
+}
+.arrivals h1 {
+  color: #1e00a9;
+}
+.support {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  margin: 0 auto;
+}
 
+.support {
+  padding: 20px;
+}
+.product-support {
+  border: 1px solid #dbdae0;
+  padding: 50px;
+  background-color: whitesmoke;
+}
+.product-support h2 {
+  margin-top: 20px;
+}
+.product-support h4 {
+  margin-top: 20px;
+  font-size: 12px;
+  font-weight: 400;
+}
+.btn3 {
+  background-color: white;
+  width: 200px;
+  height: 30px;
+  border: 1px solid #1e00a9;
+  margin-top: 30px;
+  border-radius: 10px;
+  color: #1e00a9;
+}
+
+.header-support {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 50px;
+}
+.header-support p {
+  margin-top: 20px;
+}
+.header-support h1 {
+  margin-top: 20px;
+  color: #1e00a9;
+  font-size: 40px;
+}
+
+.header-support input {
+  background-color: white;
+  width: 500px;
+  height: 40px;
+  border: 1px solid #1e00a9;
+  margin-top: 30px;
+  border-radius: 10px;
+  color: #1e00a9;
+  padding-left: 20px;
+}
+.btn4 {
+  background-color: #1e00a9;
+  width: 150px;
+  height: 40px;
+  border: 1px solid #1e00a9;
+  margin-top: 30px;
+  border-radius: 10px;
+  color: white;
+}
+.track {
+  margin-top: 40px;
+  padding-bottom: 30px;
+}
+.track-text {
+  margin-top: 20px;
+  text-align: center;
+  border: 1px solid #1e00a9;
+  width: 50%;
+  margin: 0 auto;
+  padding: 50px;
+  border-radius: 10px;
+}
+.track-text h1 {
+  margin-top: 30px;
+  color: #1e00a9;
+}
+.track-text p {
+  margin-top: 20px;
+  font-size: 12px;
+}
+.track-text h5 {
+  margin-top: 40px;
+  text-align: left;
+  margin-left: 40px;
+}
+.track-text input {
+  background-color: white;
+  width: 600px;
+  height: 40px;
+  border: 1px solid #1e00a9;
+  margin-top: 30px;
+
+  color: #1e00a9;
+  padding-left: 20px;
+}
+.btn5 {
+  background-color: #1e00a9;
+  width: 620px;
+  height: 40px;
+  border: 1px solid #1e00a9;
+  margin-top: 30px;
+  color: white;
+  padding-left: 20px;
+}
+.return {
+  width: 90%;
+  margin: 0 auto;
+}
+.return h1 {
+  color: #1e00a9;
+  margin-top: 30px;
+}
+.return h2 {
+  margin-top: 40px;
+}
+.second-return {
+  width: 80%;
+  margin: 0 auto;
+}
+.third-return {
+  display: flex;
+  justify-content: space-between;
+
+  padding: 20px;
+  gap: 30px;
+}
+.third-re {
+  border: 1px solid #dbdae0;
+  padding: 50px;
+  background-color: whitesmoke;
+  padding: 30px;
+  text-align: left;
+}
+.third-re h1 {
+  margin-bottom: 20px;
+  color: #1e00a9;
+}
+.third-re h5 {
+  margin-bottom: 20px;
+}
+.third-re p {
+  font-size: 12px;
+}
+.refund-process {
+  padding-top: 50px;
+  width: 70%;
+  margin: 0 auto;
+  border: 1px solid #dbdae0;
+  padding: 50px;
+  background-color: whitesmoke;
+  padding: 30px;
+  margin-top: 50px;
+  text-align: left;
+}
+.refund-process h1 {
+  margin-top: 50px;
+  color: #1e00a9;
+}
+.refund-process p {
+  font-size: 12px;
+  margin-top: 20px;
+}
+.refund-expectation {
+  padding-top: 50px;
+  width: 70%;
+  margin: 0 auto;
+  border: 1px solid #dbdae0;
+  padding: 50px;
+  background-color: whitesmoke;
+  padding: 30px;
+  margin-top: 50px;
+  text-align: left;
+  padding-bottom: 50px;
+  margin-bottom: 50px;
+}
+.refund-expectation h1 {
+  margin-top: 50px;
+  color: red;
+}
+.refund-expectation p {
+  font-size: 12px;
+  margin-top: 20px;
+}
+.shipping {
+  margin-top: 50px;
+  width: 80%;
+  margin: 0 auto;
+}
+.shipping h1 {
+  text-align: center;
+  margin-top: 70px;
+  color: #1e00a9;
+}
+.ship P {
+  font-size: 12px;
+  text-align: center;
+  margin-top: 30px;
+}
+.shipping-global {
+  display: flex;
+  justify-content: space-between;
+
+  border: 1px solid #dbdae0;
+  padding: 50px;
+  background-color: whitesmoke;
+  padding: 30px;
+  margin-top: 50px;
+  text-align: left;
+  padding-bottom: 20px;
+  margin-bottom: 50px;
+}
+.shipping-global p {
+  font-size: 12px;
+  margin-top: 10px;
+}
+.btn6 {
+  background-color: #1e00a9;
+  width: 150px;
+  height: 30px;
+  border: 1px solid #1e00a9;
+  color: white;
+  font-size: 12px;
+}
+
+.delivery {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.free-delivery {
+  border: 1px solid #dbdae0;
+  padding: 60px;
+  background-color: whitesmoke;
+
+  text-align: left;
+  padding-bottom: 20px;
+  margin-bottom: 70px;
+}
+.free-delivery-no {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.free-delivery h6 {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 400;
+}
+.faq-input {
+  width: 60%;
+  margin: 0 auto;
+  align-items: center;
+}
+.faq-input h3 {
+  margin-top: 30px;
+}
+
+.faq-input input {
+  width: 800px;
+
+  margin-top: 20px;
+  padding: 10px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  padding-top: 70px;
+  margin: 0 auto;
+}
+.contact-container h4 {
+  margin-top: 10px;
+  font-weight: 500;
+}
+.message-text {
+  border: 1px solid #dbdae0;
+  padding: 60px;
+  background-color: whitesmoke;
+
+  text-align: left;
+  padding-bottom: 20px;
+  margin-bottom: 70px;
+}
+.m input {
+  width: 300px;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.btn7 {
+  background-color: #1e00a9;
+  width: 320px;
+  height: 40px;
+  border: 1px solid #1e00a9;
+  text-align: center;
+  align-items: center;
+  margin-top: 30px;
+  color: white;
+}
+.con-text {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 40px;
+}
+.contact-text {
+  border: 1px solid #dbdae0;
+  padding: 60px;
+  background-color: whitesmoke;
+  text-align: left;
+  padding-bottom: 20px;
+  margin-bottom: 70px;
+}
+
+.mobile-nav {
+  display: none;
+}
 @media screen and (max-width: 700px) {
   .navbar {
     justify-content: space-between;
@@ -264,5 +607,125 @@ a {
     margin: 0 auto;
     padding-top: 10px;
     padding-bottom: 20px;
+  }
+  .support {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .delivery {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .contact-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .shipping-global {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .free-delivery-no {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .arrivals {
+    font-size: 30px;
+    margin-top: 50px;
+    margin-bottom: 100px;
+  }
+  .header-support input {
+    width: 300px;
+  }
+  .track-text input {
+    width: 300px;
+  }
+  .faq-input input {
+    width: 300px;
+  }
+  .arrivals h1 {
+    font-size: 30px;
+  }
+  .contact-container {
+    width: 90%;
+  }
+  .message-text {
+    width: 90%;
+  }
+  .arrivals {
+    font-size: 30px;
+    margin-top: 50px;
+    margin-bottom: 100px;
+  }
+  .header-support input {
+    width: 300px;
+  }
+  .track-text input {
+    width: 300px;
+  }
+  .faq-input input {
+    width: 300px;
+  }
+  .arrivals h1 {
+    font-size: 30px;
+  }
+  .contact-container {
+    width: 90%;
+  }
+  .message-text {
+    width: 90%;
+  }
+  .arrivals {
+    font-size: 30px;
+    margin-top: 50px;
+    margin-bottom: 100px;
+  }
+  .header-support input {
+    width: 300px;
+  }
+  .track-text input {
+    width: 300px;
+  }
+  .faq-input input {
+    width: 300px;
+  }
+  .arrivals h1 {
+    font-size: 30px;
+  }
+  .contact-container {
+    width: 90%;
+  }
+  .message-text {
+    width: 90%;
+  }
+  .arrivals {
+    font-size: 30px;
+    margin-top: 50px;
+    margin-bottom: 100px;
+  }
+  .label input {
+    width: 150px;
+  }
+  .btn5 {
+    width: 150px;
+  }
+  .refund-expectation {
+    width: 90%;
+  }
+  .return {
+    width: 90%;
+  }
+  .refund-process {
+    width: 90%;
+  }
+  .return h1 {
+    font-size: 20px;
+  }
+  .return {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .third-return {
+    flex-direction: column;
+    gap: 20px;
   }
 }
